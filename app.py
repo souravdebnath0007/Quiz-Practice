@@ -44,7 +44,7 @@ GROQ_KEYS = [
 
 GROQ_KEYS = [k for k in GROQ_KEYS if k]
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "openai/gpt-oss-120b"
 
 def clear_exam():
     session.pop("quiz", None)

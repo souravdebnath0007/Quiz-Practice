@@ -73,7 +73,11 @@ def call_groq(messages, temperature=0.7):
                 json={
                     "model": MODEL,
                     "messages": messages,
-                    "temperature": temperature
+                    "temperature": 0.3,
+                    "response_format": {
+                        "type": "json_object"
+                    },
+                    "reasoning_format": "hidden"
                 },
                 timeout=120
             )
